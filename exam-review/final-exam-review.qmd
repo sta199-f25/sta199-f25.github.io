@@ -53,6 +53,7 @@ Fill in the blanks for the code below for computing the correlation between `hou
 
 ```{r}
 #| eval: false
+#| echo: true
 gss |>
   _____(r = cor(hours, age))
 ```
