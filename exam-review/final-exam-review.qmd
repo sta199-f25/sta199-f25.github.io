@@ -69,6 +69,7 @@ Fill in the blanks for the code below for simulating the bootstrap distribution 
 
 ```{r}
 #| eval: false
+#| echo: true
 gss |>
    specify(hours ~ age) |> 
    _[BLANK 1]_(reps = 1000, type = "_[BLANK 2]_") |>
