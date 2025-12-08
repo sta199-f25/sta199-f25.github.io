@@ -1,0 +1,25 @@
+---
+title: Final exam review
+subtitle: Suggested answers
+execute:
+  echo: false
+---
+
+1. (b) 0
+2. (c) `summarize`
+3. (c) BLANK 1: `generate`, BLANK 2: `"bootstrap"`
+4. (b) (-0.10, 0.10)
+
+5. (c) We are 95% confident that the mean number of texts per month of all American teens is between 1450 and 1550.
+6. (d) All of the above.
+7. (b) Fail to reject the null.
+8. (a) Reject the null.
+9. (c) Categorical with two levels.
+10. (a) False positive.
+11. (b) The variability of a statistic across different samples from the same population.
+12. (b) 2.5%
+13. (a)
+14. (c) R-squared of Model I > R-squared of Model II
+15. (a) I > II
+16. False. Increasing the sample size decreases the standard error of the sample statistic, and hence the width of the confidence interval -- not the number of bootstrap samples.
+17. True.
