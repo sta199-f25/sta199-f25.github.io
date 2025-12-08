@@ -11,6 +11,10 @@ execute:
   warning: false
 ---
 
+::: callout-note
+Suggested answers can be found [here](/exam-review/final-exam-review-A.qmd), but resist the urge to peek before you go through it yourself.
+:::
+
 ```{r}
 library(tidyverse)
 library(tidymodels)
